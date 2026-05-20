@@ -1,0 +1,7 @@
+# secim.omerkaya.com.tr — https://secim.omerkaya.com.tr/ → index.html
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^imo_secim_v3\.html$ / [R=301,L]
+</IfModule>
